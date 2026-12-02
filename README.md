@@ -21,13 +21,15 @@ Select sketch option and choose create sketch
 ### STEP-3: 
 1. Create the sketch using circle, line, trim operations as shown in figure
 2. Apply finish sketch 
+<img width="316" height="533" alt="Screenshot 2026-11-11 202533" src="https://github.com/user-attachments/assets/ef17e609-75ea-4303-ae12-fc31c6abd55c" />
 
 ### STEP-4:
  Use the extrude option to convert the 2D to 3D.
 
 ### STEP-5:
 Switch to drawing mode from design mode 
-          
+      <img width="316" height="533" alt="Screenshot 2026-11-11 202533" src="https://github.com/user-attachments/assets/2a3d08e9-1d04-469f-a9d3-be039dcef42e" />
+    
 ### STEP-6:
 1. Select the base view and position the model to project from base view 
 2. Select the projected view to generate orthographic projections
@@ -36,6 +38,7 @@ Switch to drawing mode from design mode
 ![image](https://user-images.githubusercontent.com/113594316/199408705-ed302b2a-90c3-41c0-9cc4-791a93366e2a.png)
 
 ## OUTPUT
+<img width="1023" height="728" alt="Screenshot 2026-12-02 211611" src="https://github.com/user-attachments/assets/089f70a8-6f66-4396-89cc-a7262b2ccb79" />
 
 
 ## RESULT:
